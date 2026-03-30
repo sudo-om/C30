@@ -1,5 +1,7 @@
 # C30 — Food Coupon Tracker
 
+**Live Demo:** [https://c30.vercel.app](https://c30.vercel.app)
+
 A full-stack MERN application for tracking food coupons.
 
 ## Tech Stack
